@@ -20,6 +20,8 @@ A bank that lends on the unsecured market requires compensations for facing the 
 
 
 
+**DOI:** [10.1016/j.jbankfin.2016.03.014](https://doi.org/10.1016/j.jbankfin.2016.03.014)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jbankfin.2016.03.014){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

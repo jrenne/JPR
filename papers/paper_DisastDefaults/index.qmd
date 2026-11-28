@@ -20,6 +20,8 @@ We define a disastrous default as the default of a systemic entity. Such an even
 
 
 
+**DOI:** [10.1093/rof/rfaa042](https://doi.org/10.1093/rof/rfaa042)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1093/rof/rfaa042){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3188085){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

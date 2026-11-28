@@ -21,6 +21,8 @@ We develop a dynamic sovereign credit risk model using the concept of fiscal fat
 
 
 
+**DOI:** [10.2139/ssrn.3475425](https://doi.org/10.2139/ssrn.3475425)
+
 ::: {.feature-actions}
 [Read the article](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3475425){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](https://www.dropbox.com/s/pd779gulba3bmou/FL_Rcodes.zip?dl=0){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

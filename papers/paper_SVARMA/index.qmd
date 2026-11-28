@@ -20,6 +20,8 @@ The basic assumption of a structural vector autoregressive moving average (SVARM
 
 
 
+**DOI:** [10.1093/restud/rdz028](https://doi.org/10.1093/restud/rdz028)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1093/restud/rdz028){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](https://doi.org/10.1093/restud/rdz028){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

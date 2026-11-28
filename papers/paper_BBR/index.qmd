@@ -20,6 +20,8 @@ This paper proposes long-run estimates of ex ante real interest rates in Switzer
 
 
 
+**DOI:** [10.1186/s41937-022-00095-3](https://doi.org/10.1186/s41937-022-00095-3)
+
 ::: {.feature-actions}
 [Read the article](https://sjes.springeropen.com/articles/10.1186/s41937-022-00095-3){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

@@ -19,6 +19,8 @@ The aim of the present chapter is to propose a general and tractable strategy to
 
 
 
+**DOI:** [10.1017/cbo9781107045149.008](https://doi.org/10.1017/cbo9781107045149.008)
+
 ::: {.feature-actions}
 [Read the article](Monfort_Renne_chapter.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [View the book](https://www.cambridge.org/hn/universitypress/subjects/economics/macroeconomics-and-monetary-economics/developments-macro-finance-yield-curve-modelling){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

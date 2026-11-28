@@ -20,6 +20,8 @@ The well-known problem of non-identifiability of structural VAR models disappear
 
 
 
+**DOI:** [10.1016/j.jeconom.2016.09.007](https://doi.org/10.1016/j.jeconom.2016.09.007)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jeconom.2016.09.007){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Tutorial and replication code](https://jrenne.github.io/IdentifStructShocks/NonGaussian.html){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

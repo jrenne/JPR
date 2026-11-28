@@ -21,6 +21,8 @@ This paper uses a tractable stochastic integrated-assessment model to analyze th
 
 
 
+**DOI:** [10.3982/QE2570](https://doi.org/10.3982/QE2570)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.3982/QE2570){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [R-Shiny interface](https://jrenne.shinyapps.io/AP-IAM/){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

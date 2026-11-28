@@ -20,6 +20,8 @@ We estimate a time-varying “natural” rate of interest (TVNRI) for a syntheti
 
 
 
+**DOI:** [10.1016/j.euroecorev.2006.11.006](https://doi.org/10.1016/j.euroecorev.2006.11.006)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.euroecorev.2006.11.006){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

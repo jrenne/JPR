@@ -20,6 +20,8 @@ This paper proposes a methodology to price bonds jointly issued by a group of co
 
 
 
+**DOI:** [10.1287/mnsc.2023.4740](https://doi.org/10.1287/mnsc.2023.4740)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1287/mnsc.2023.4740){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](https://doi.org/10.1287/mnsc.2023.4740){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

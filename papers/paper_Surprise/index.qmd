@@ -20,6 +20,8 @@ In order to derive closed-form expressions of the prices of credit derivatives, 
 
 
 
+**DOI:** [10.1016/j.jeconom.2014.05.005](https://doi.org/10.1016/j.jeconom.2014.05.005)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jeconom.2014.05.005){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

@@ -21,6 +21,8 @@ This article presents a general discrete-time affine framework aimed at jointly 
 
 
 
+**DOI:** [10.1093/jjfinec/nbs020](https://doi.org/10.1093/jjfinec/nbs020)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1093/jjfinec/nbs020){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

@@ -23,6 +23,8 @@ La question se pose de savoir s'il existe, dans le choix des caractéristiques d
 
 
 
+**DOI:** [10.3406/ecop.2006.7947](https://doi.org/10.3406/ecop.2006.7947)
+
 ::: {.feature-actions}
 [Read the article](https://www.cairn.info/revue-economie-et-prevision-2006-2-page-171.htm){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

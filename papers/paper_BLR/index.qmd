@@ -20,6 +20,8 @@ Inflation risk premiums tend to be positive in an economy mainly hit by supply s
 
 
 
+**DOI:** [10.1093/jjfinec/nbae038](https://doi.org/10.1093/jjfinec/nbae038)
+
 ::: {.feature-actions}
 [Read the article](BLR.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Online appendix](OA.pdf){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

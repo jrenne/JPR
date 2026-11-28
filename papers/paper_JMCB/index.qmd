@@ -24,6 +24,8 @@ We use several U.S. and euro-area surveys of professional forecasters to estimat
 
 
 
+**DOI:** [10.1111/jmcb.12622](https://doi.org/10.1111/jmcb.12622)
+
 ::: {.feature-actions}
 [Read the article](https://onlinelibrary.wiley.com/doi/abs/10.1111/jmcb.12622){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [R-Shiny interface](https://jrenne.shinyapps.io/ShinyGMR/){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

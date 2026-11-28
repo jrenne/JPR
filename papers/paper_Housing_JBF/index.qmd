@@ -20,6 +20,8 @@ We investigate the extent to which it is possible to detect asset-price booms an
 
 
 
+**DOI:** [10.1016/j.jbankfin.2014.05.015](https://doi.org/10.1016/j.jbankfin.2014.05.015)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jbankfin.2014.05.015){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

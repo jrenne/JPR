@@ -20,6 +20,8 @@ This article proposes an overview of the usefulness of the regime switching appr
 
 
 
+**DOI:** [10.1093/jjfinec/nbt019](https://doi.org/10.1093/jjfinec/nbt019)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1093/jjfinec/nbt019){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

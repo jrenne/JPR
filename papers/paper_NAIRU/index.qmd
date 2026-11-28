@@ -26,8 +26,10 @@ En se fondant sur cette idée, la mise en œuvre de méthodes statistiques assez
 
 
 
+**DOI:** [10.3406/ecop.2007.7985](https://doi.org/10.3406/ecop.2007.7985)
+
 ::: {.feature-actions}
-[Read the article](https://www.cairn.info/revue-economie-et-prevision-2007-1-page-129.htm3){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Read the article](https://doi.org/10.3406/ecop.2007.7985){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [English version](2007-004-10en.pdf){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
 :::
 

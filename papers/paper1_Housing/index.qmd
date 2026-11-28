@@ -20,6 +20,8 @@ Over the recent months, several initiatives have taken place to develop macro-pr
 
 
 
+**DOI:** [10.1007/978-3-642-15340-2_16](https://doi.org/10.1007/978-3-642-15340-2_16)
+
 ::: {.feature-actions}
 [Read the article](https://link.springer.com/chapter/10.1007/978-3-642-15340-2_16){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

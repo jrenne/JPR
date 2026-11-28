@@ -22,6 +22,8 @@ This paper presents a no-arbitrage yield-curve model that explicitly incorporate
 
 
 
+**DOI:** [10.1515/snde-2016-0043](https://doi.org/10.1515/snde-2016-0043)
+
 ::: {.feature-actions}
 [Read the article](https://www.degruyter.com/document/doi/10.1515/snde-2016-0043){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

@@ -19,6 +19,8 @@ We study the debt-stabilizing properties of indexing debt to GDP using a consump
 
 
 
+**DOI:** [10.1016/j.jbankfin.2024.107131](https://doi.org/10.1016/j.jbankfin.2024.107131)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jbankfin.2024.107131){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](https://github.com/jrenne/GDP_LB){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

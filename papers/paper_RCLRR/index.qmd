@@ -20,6 +20,8 @@ One of the objectives of the recent microprudential regulation is to separate th
 
 
 
+**DOI:** [10.1016/j.jedc.2022.104502](https://doi.org/10.1016/j.jedc.2022.104502)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jedc.2022.104502){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 :::

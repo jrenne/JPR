@@ -19,6 +19,8 @@ image-alt: "Monte Carlo comparison of state estimates under alternative filterin
 We propose a new filtering and smoothing technique for non-linear state-space models. Observed variables are quadratic functions of latent factors following a Gaussian VAR. Stacking the vector of factors with its vectorized outer-product, we form an augmented state vector whose first two conditional moments are known in closed-form. We also provide analytical formulae for the unconditional moments of this augmented vector. Our new Quadratic Kalman Filter (Qkf) exploits these properties to formulate fast and simple filtering and smoothing algorithms. A simulation study first emphasizes that the Qkf outperforms the extended and unscented approaches in the filtering exercise showing up to 70% RMSEs improvement of filtered values. Second, it provides evidence that Qkf-based maximum-likelihood estimates of model parameters always possess lower bias or lower RMSEs than the alternative estimators.
 
 
+**DOI:** [10.1016/j.jeconom.2015.01.003](https://doi.org/10.1016/j.jeconom.2015.01.003)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1016/j.jeconom.2015.01.003){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](http://www.runmycode.org/companion/view/313){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}

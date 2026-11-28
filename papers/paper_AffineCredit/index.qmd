@@ -23,6 +23,8 @@ We propose a discrete-time affine pricing model that simultaneously allows for (
 
 
 
+**DOI:** [10.1287/mnsc.2020.3658](https://doi.org/10.1287/mnsc.2020.3658)
+
 ::: {.feature-actions}
 [Read the article](https://doi.org/10.1287/mnsc.2020.3658){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
 [Replication code](https://www.dropbox.com/s/1m0g9p4bt1vkhm2/Rcode_CDS.zip?dl=0){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
