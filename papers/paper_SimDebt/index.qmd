@@ -3,6 +3,7 @@ title: "Une modélisation analytique des stratégies d'endettement de l'État"
 author: "Jean-Paul Renne, Nicolas Sagnes"
 description: "DPAE"
 date: "2/1/2006"
+date-format: "MMM D, YYYY"
 categories: [public debt, short paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Une mod\u00e9lisation analytique des strat\u00e9gies d'endettement de l'\u00c9tat"
@@ -21,19 +22,9 @@ La mission du gestionnaire de la dette de l'État (l'Agence France Trésor) est 
 
 Des mesures de coût et de risque peuvent être effectuées à partir de simulations d'un grand nombre de scenarii macro-financiers auxquels sont appliquées plusieurs stratégies d'endettement, correspondant à différentes parts d'encours de dette indexée.
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="diagnostics-previsions-et-analyses-economiques_99_2006-02.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](diagnostics-previsions-et-analyses-economiques_99_2006-02.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

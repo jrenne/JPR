@@ -3,6 +3,7 @@ title: "Options embedded in ECB Targeted refinancing operations"
 author: "Jean-Paul Renne"
 description: "Banque de France Working Paper"
 date: "10/1/2014"
+date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Options embedded in ECB Targeted refinancing operations"
@@ -18,19 +19,9 @@ image-alt: "Illustration for Options embedded in ECB Targeted refinancing operat
 In June 2014, the European Central Bank (ECB) announced the implementation of new refinancing operations aimed at supporting bank lending to the non-financial private sector. This paper exhibits and prices options embedded in these Targeted Longer-Term Refinancing Operations. In particular, it shows how these options participate to the incentive mechanisms at play in these operations. Quantitative results point to substantial gains – for participating banks – attached to the satisfaction of lending conditions defined by the scheme.
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2515332" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2515332){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

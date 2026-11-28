@@ -3,6 +3,7 @@ title: "Disastrous Defaults"
 author: "Christian Gouriéroux, Alain Monfort, Sarah Mouabbi, Jean-Paul Renne"
 description: "Review of Finance"
 date: "8/18/2017"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, macroprudential policy, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Disastrous Defaults"
@@ -19,37 +20,11 @@ We define a disastrous default as the default of a systemic entity. Such an even
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1093/rof/rfaa042" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to journal's website</a>
-<a class="btn btn-primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3188085" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to preprint on SSRN</a>
-<a class="btn btn-primary" href="https://github.com/jrenne/DisastrousDefaults" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Codes on GitHub</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1093/rof/rfaa042){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Preprint on SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3188085){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+[Replication code](https://github.com/jrenne/DisastrousDefaults){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

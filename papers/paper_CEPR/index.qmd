@@ -3,6 +3,7 @@ title: "Is economic activity in the G7 synchronized? Common shocks versus spillo
 author: "Alain Monfort Giovanni Vitale Rasmus Ruffer Jean-Paul Renne"
 description: " CEPR Discussion Paper"
 date: "11/23/2003"
+date-format: "MMM D, YYYY"
 categories: [macroeconomic dynamics, permanent working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Is economic activity in the G7 synchronized? Common shocks versus spillover effects"
@@ -19,28 +20,10 @@ This paper analyses the co-movement in activity, measured by GDP and industrial 
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://cepr.org/publications/dp4119" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper (CEPR website)</a>
-<a class="btn btn-primary" href="https://eabcn.org/paper/economic-activity-g7-synchronized-common-shocks-versus-spillover-effects" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper (EABCN website)</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://cepr.org/publications/dp4119){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Alternative version (EABCN)](https://eabcn.org/paper/economic-activity-g7-synchronized-common-shocks-versus-spillover-effects){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

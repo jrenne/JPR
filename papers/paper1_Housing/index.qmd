@@ -3,6 +3,7 @@ title: "House price boom/bust cycles: identification issues and macro-prudential
 author: "Vladimir Borgy, Laurent Clerc, Jean-Paul Renne "
 description: "Housing Markets in Europe: Book chapter"
 date: "9/1/2010"
+date-format: "MMM D, YYYY"
 categories: [macroprudential policy,book chapter]
 image: "thumbnail.png"
 image-alt: "Illustration for House price boom/bust cycles: identification issues and macro-prudential implications"
@@ -19,19 +20,9 @@ Over the recent months, several initiatives have taken place to develop macro-pr
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://link.springer.com/chapter/10.1007/978-3-642-15340-2_16" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://link.springer.com/chapter/10.1007/978-3-642-15340-2_16){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

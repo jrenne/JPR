@@ -3,6 +3,7 @@ title: "Fiscal fatigue and sovereign credit spreads"
 author: "Jean-Paul Renne, Kevin Pallara"
 description: "Working Paper"
 date: "5/16/2024"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, public debt, working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Fiscal fatigue and sovereign credit spreads"
@@ -20,46 +21,12 @@ We develop a dynamic sovereign credit risk model using the concept of fiscal fat
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3475425" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">SSRN</a>
-<a class="btn btn-primary" href="https://www.dropbox.com/s/pd779gulba3bmou/FL_Rcodes.zip?dl=0" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Codes</a>
-<a class="btn btn-primary" href="https://jrenne.github.io/ShadowIntensity/" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Shadow intensity</a>
-<a class="btn btn-primary" href="OA.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Online Appendix</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3475425){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Replication code](https://www.dropbox.com/s/pd779gulba3bmou/FL_Rcodes.zip?dl=0){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+[Shadow intensity model](https://jrenne.github.io/ShadowIntensity/){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+[Online appendix](OA.pdf){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

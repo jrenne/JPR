@@ -3,6 +3,7 @@ title: "Caractéristiques des marchés du travail dans les pays de l'OCDE"
 author: "Romain Bouis, Jean-Paul Renne"
 description: "Economie & Prevision"
 date: "1/1/2006"
+date-format: "MMM D, YYYY"
 categories: [fiscal policy,macroeconomic dynamics,short paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Caract\u00e9ristiques des march\u00e9s du travail dans les pays de l'OCDE"
@@ -22,19 +23,9 @@ La question se pose de savoir s'il existe, dans le choix des caractéristiques d
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://www.cairn.info/revue-economie-et-prevision-2006-2-page-171.htm" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://www.cairn.info/revue-economie-et-prevision-2006-2-page-171.htm){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

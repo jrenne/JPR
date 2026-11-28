@@ -3,6 +3,7 @@ title: "Regime switching and bond pricing"
 author: "Christian Gouriéroux, Alain Monfort, Fulvio Pegoraro, Jean-Paul Renne"
 description: "Journal of Financial Econometrics"
 date: "9/14/2013"
+date-format: "MMM D, YYYY"
 categories: [term structure, econometrics, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Regime switching and bond pricing"
@@ -19,19 +20,9 @@ This article proposes an overview of the usefulness of the regime switching appr
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1093/jjfinec/nbt019" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1093/jjfinec/nbt019){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

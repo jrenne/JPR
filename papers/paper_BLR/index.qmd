@@ -3,6 +3,7 @@ title: "Time-varying risk aversion and inflation-consumption correlation in an e
 author: "Tilman Bletzinger, Wolfgang Lemke, Jean-Paul Renne"
 description: "Journal of Financial Econometrics"
 date: "01/13/2025"
+date-format: "MMM D, YYYY"
 categories: [term structure, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Time-varying risk aversion and inflation-consumption correlation in an equilibrium term structure model"
@@ -19,37 +20,11 @@ Inflation risk premiums tend to be positive in an economy mainly hit by supply s
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="BLR.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-<a class="btn btn-primary" href="OA.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Online Appendix</a>
-<a class="btn btn-primary" href="https://github.com/jrenne/Codes_BLR" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Replication codes</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](BLR.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Online appendix](OA.pdf){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+[Replication code](https://github.com/jrenne/Codes_BLR){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

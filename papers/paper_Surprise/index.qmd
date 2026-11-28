@@ -3,6 +3,7 @@ title: "Pricing default events: Surprise, exogeneity and contagion"
 author: "Christian Gouriéroux, Alain Monfort, Jean-Paul Renne"
 description: "Journal of Econometrics"
 date: "10/1/2014"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Pricing default events: Surprise, exogeneity and contagion"
@@ -19,19 +20,9 @@ In order to derive closed-form expressions of the prices of credit derivatives, 
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1016/j.jeconom.2014.05.005" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1016/j.jeconom.2014.05.005){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

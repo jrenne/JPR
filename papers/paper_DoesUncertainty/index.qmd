@@ -3,6 +3,7 @@ title: "Does uncertainty make a time-varying natural rate of interest irrelevant
 author: "Jean-Stéphane Mésonnier, Jean-Paul Renne"
 description: "Banque de France Working Paper"
 date: "9/1/2007"
+date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for Does uncertainty make a time-varying natural rate of interest irrelevant for the conduct of monetary policy?"
@@ -19,19 +20,9 @@ We compute optimized monetary policy rules for the ECB when the euro area econom
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://publications.banque-france.fr/sites/default/files/medias/documents/working-paper_175_2007.pdf3" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://publications.banque-france.fr/sites/default/files/medias/documents/working-paper_175_2007.pdf3){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

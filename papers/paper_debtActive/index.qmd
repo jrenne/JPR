@@ -3,6 +3,7 @@ title: "What are the consequences of active management of average debt maturity 
 author: "Jean-Paul Renne"
 description: "Direction du Tresor Working Paper"
 date: "11/1/2007"
+date-format: "MMM D, YYYY"
 categories: [public debt, permanent working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for What are the consequences of active management of average debt maturity in terms of cost and risk?"
@@ -18,19 +19,9 @@ Since 2001, Agence France Trésor has been managing the average maturity of debt
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="document-de-travail_2007-10_0.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](document-de-travail_2007-10_0.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

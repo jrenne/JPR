@@ -3,6 +3,7 @@ title: "Compound auto-regressive processes and defaultable bond pricing"
 author: "Alain Monfort, Jean-Paul Renne"
 description: "Book chapter in Developments in Macro-Finance Yield Curve Modelling"
 date: "9/1/2016"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, econometrics, book chapter]
 image: "thumbnail.png"
 image-alt: "Illustration for Compound auto-regressive processes and defaultable bond pricing"
@@ -18,28 +19,10 @@ The aim of the present chapter is to propose a general and tractable strategy to
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://www.cambridge.org/hn/universitypress/subjects/economics/macroeconomics-and-monetary-economics/developments-macro-finance-yield-curve-modelling" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to book</a>
-<a class="btn btn-primary" href="Monfort_Renne_chapter.pdf" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to chapter</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](Monfort_Renne_chapter.pdf){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[View the book](https://www.cambridge.org/hn/universitypress/subjects/economics/macroeconomics-and-monetary-economics/developments-macro-finance-yield-curve-modelling){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

@@ -3,6 +3,7 @@ title: "Default, liquidity and crises: an econometric framework"
 author: "Alain Monfort, Jean-Paul Renne"
 description: "Journal of Financial Econometrics"
 date: "11/29/2012"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Default, liquidity and crises: an econometric framework"
@@ -20,19 +21,9 @@ This article presents a general discrete-time affine framework aimed at jointly 
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1093/jjfinec/nbs020" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1093/jjfinec/nbs020){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

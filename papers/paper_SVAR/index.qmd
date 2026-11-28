@@ -3,6 +3,7 @@ title: "Statistical inference for independent component analysis: Application to
 author: "Christian Gouriéroux, Alain Monfort, Jean-Paul Renne"
 description: "Journal of Econometrics"
 date: "1/1/2017"
+date-format: "MMM D, YYYY"
 categories: [macroeconomic dynamics, econometrics, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Statistical inference for independent component analysis: Application to structural VAR models"
@@ -19,28 +20,10 @@ The well-known problem of non-identifiability of structural VAR models disappear
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1016/j.jeconom.2016.09.007" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-<a class="btn btn-primary" href="https://jrenne.github.io/IdentifStructShocks/NonGaussian.html" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Tutorial and replication codes</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1016/j.jeconom.2016.09.007){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Tutorial and replication code](https://jrenne.github.io/IdentifStructShocks/NonGaussian.html){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

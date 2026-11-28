@@ -3,6 +3,7 @@ title: "Identification and estimation in non-fundamental structural VARMA models
 author: "Christian Gouriéroux, Alain Monfort, Jean-Paul Renne"
 description: "Review of Economic Studies"
 date: "9/17/2019"
+date-format: "MMM D, YYYY"
 categories: [macroeconomic dynamics, econometrics, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Identification and estimation in non-fundamental structural VARMA models"
@@ -19,19 +20,10 @@ The basic assumption of a structural vector autoregressive moving average (SVARM
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1093/restud/rdz028" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper and replication codes</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1093/restud/rdz028){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Replication code](https://doi.org/10.1093/restud/rdz028){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

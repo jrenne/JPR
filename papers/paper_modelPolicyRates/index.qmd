@@ -3,6 +3,7 @@ title: "A model of the euro-area yield curve with discrete policy rates"
 author: "Jean-Paul Renne"
 description: "Studies in Nonlinear Dynamics & Econometrics"
 date: "5/31/2016"
+date-format: "MMM D, YYYY"
 categories: [term structure, monetary policy, published]
 image: "thumbnail.png"
 image-alt: "Illustration for A model of the euro-area yield curve with discrete policy rates"
@@ -21,19 +22,9 @@ This paper presents a no-arbitrage yield-curve model that explicitly incorporate
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://www.degruyter.com/document/doi/10.1515/snde-2016-0043" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://www.degruyter.com/document/doi/10.1515/snde-2016-0043){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 <!-- In order to have bibtex in place of R code, add in front matter: -->

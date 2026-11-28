@@ -3,6 +3,7 @@ title: "Required capital for long run risk"
 author: "Christian Gouriéroux, Alain Monfort, Jean-Paul Renne"
 description: "Journal of Economic Dynamics & Control"
 date: "8/1/2022"
+date-format: "MMM D, YYYY"
 categories: [macroprudential policy, published, climate risks]
 image: "thumbnail.png"
 image-alt: "Illustration for Required capital for long run risk"
@@ -19,19 +20,9 @@ One of the objectives of the recent microprudential regulation is to separate th
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1016/j.jedc.2022.104502" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1016/j.jedc.2022.104502){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

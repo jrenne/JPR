@@ -3,6 +3,7 @@ title: "The effectiveness of monetary policy since the onset of the financial cr
 author: "Romain Bouis, Łukasz Rawdanowicz, Jean-Paul Renne, Shingo Watanabe, Ane Kathrine Christensen"
 description: "OECD Economics Department Working Papers"
 date: "8/12/2013"
+date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
 image-alt: "Illustration for The effectiveness of monetary policy since the onset of the financial crisis"
@@ -21,19 +22,9 @@ In the wake of the Great Recession, a massive monetary policy stimulus was provi
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1787/18151973" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1787/18151973){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

@@ -3,6 +3,7 @@ title: "Fiscal policy, default risk and euro-area sovereign bond spreads"
 author: "Alain Monfort, Jean-Paul Renne"
 description: "Review of Finance"
 date: "11/16/2013"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Fiscal policy, default risk and euro-area sovereign bond spreads"
@@ -19,19 +20,9 @@ This article presents an intensity-based model of euro-area sovereign spreads. T
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://academic.oup.com/rof/article/18/6/2103/1661774?login=false" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://academic.oup.com/rof/article/18/6/2103/1661774?login=false){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 

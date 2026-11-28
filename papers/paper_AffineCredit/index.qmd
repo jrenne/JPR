@@ -3,6 +3,7 @@ title: "Affine modeling of credit risk, pricing of credit events, and contagion"
 author: "Alain Monfort, Fulvio Pegoraro, Jean-Paul Renne, Guillaume Roussellet"
 description: "Management Science"
 date: "10/5/2020"
+date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
 image-alt: "Illustration for Affine modeling of credit risk, pricing of credit events, and contagion"
@@ -22,28 +23,10 @@ We propose a discrete-time affine pricing model that simultaneously allows for (
 
 
 
-```{=html}
-<div  style="margin: 30px; text-align: center;">
-<a class="btn btn-primary" href="https://doi.org/10.1287/mnsc.2020.3658" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to paper</a>
-<a class="btn btn-primary" href="https://www.dropbox.com/s/1m0g9p4bt1vkhm2/Rcode_CDS.zip?dl=0" role="button" target="_blank" style="            display: inline-block;
-            padding: 10px 20px;
-            border: 2px solid #333;
-            border-radius: 20px;
-            background-color: #f1f1f1;
-            text-decoration: none;
-            color: #333;
-            margin: 0 10px;
-            font-size: 16px;">Link to replication code</a>
-</div>
-```
+::: {.feature-actions}
+[Read the article](https://doi.org/10.1287/mnsc.2020.3658){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Replication code](https://www.dropbox.com/s/1m0g9p4bt1vkhm2/Rcode_CDS.zip?dl=0){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 
 
 
