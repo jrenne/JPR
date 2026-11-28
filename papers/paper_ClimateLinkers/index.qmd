@@ -6,7 +6,7 @@ date: "11/19/2025"
 date-format: "MMM D, YYYY"
 categories: [term structure, climate risks, published]
 image: "thumbnail.png"
-image-alt: "Illustration for An analytical framework to price long-dated climate-exposed assets"
+image-alt: "The model’s links between production, emissions, temperature and climate damage."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

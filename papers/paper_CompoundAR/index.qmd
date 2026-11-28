@@ -6,7 +6,7 @@ date: "9/1/2016"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, econometrics, book chapter]
 image: "thumbnail.png"
-image-alt: "Illustration for Compound auto-regressive processes and defaultable bond pricing"
+image-alt: "A simulated autoregressive process."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

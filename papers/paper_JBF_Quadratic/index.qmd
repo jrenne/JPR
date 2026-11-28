@@ -6,7 +6,7 @@ date: "7/1/2016"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Credit and liquidity in interbank rates: a quadratic approach"
+image-alt: "One-year default risk probabilities with uncertainty bands."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

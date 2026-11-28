@@ -1,0 +1,391 @@
+{
+  "paper1_Housing": {
+    "source": "figure.pdf",
+    "crop": [
+      118,
+      85,
+      295,
+      205
+    ]
+  },
+  "paper_AffineCredit": {
+    "source": "figure.pdf",
+    "crop": [
+      40,
+      80,
+      202,
+      184
+    ]
+  },
+  "paper_BBR": {
+    "source": "figure.pdf",
+    "crop": [
+      96,
+      91,
+      499,
+      245
+    ]
+  },
+  "paper_BLMR": {
+    "source": "figure.pdf",
+    "crop": [
+      110,
+      229,
+      291,
+      368
+    ]
+  },
+  "paper_BLR": {
+    "source": "figure.pdf",
+    "crop": [
+      77,
+      204,
+      530,
+      549
+    ]
+  },
+  "paper_CEPR": {
+    "source": "figure.pdf",
+    "crop": [
+      54,
+      145,
+      760,
+      486
+    ]
+  },
+  "paper_ClimateLinkers": {
+    "source": "figure.pdf",
+    "crop": [
+      94,
+      387,
+      518,
+      599
+    ]
+  },
+  "paper_ClimateLinkers_JFI": {
+    "source": "figure.pdf",
+    "crop": [
+      0,
+      0,
+      240,
+      260
+    ]
+  },
+  "paper_CompoundAR": {
+    "source": "figure.pdf",
+    "crop": [
+      141,
+      145,
+      301,
+      276
+    ]
+  },
+  "paper_DecomEZspreads": {
+    "source": "figure.pdf",
+    "crop": [
+      78,
+      71,
+      334,
+      319
+    ]
+  },
+  "paper_DisastDefaults": {
+    "source": "figure.pdf",
+    "crop": [
+      62,
+      50,
+      277,
+      206
+    ]
+  },
+  "paper_DoesUncertainty": {
+    "source": "figure.pdf",
+    "crop": [
+      120,
+      119,
+      450,
+      309
+    ]
+  },
+  "paper_Eurobonds": {
+    "source": "figure.pdf",
+    "crop": [
+      60,
+      291,
+      214,
+      458
+    ]
+  },
+  "paper_FiscalLimits": {
+    "source": "figure.pdf",
+    "crop": [
+      64,
+      89,
+      540,
+      379
+    ]
+  },
+  "paper_GDPLB": {
+    "source": "figure.pdf",
+    "crop": [
+      58,
+      169,
+      555,
+      410
+    ]
+  },
+  "paper_Housing_JBF": {
+    "source": "figure.pdf",
+    "crop": [
+      118,
+      85,
+      295,
+      205
+    ]
+  },
+  "paper_JBF_Quadratic": {
+    "source": "figure.pdf",
+    "crop": [
+      72,
+      327,
+      538,
+      488
+    ]
+  },
+  "paper_JFEC_defaults": {
+    "source": "figure.pdf",
+    "crop": [
+      129,
+      282,
+      452,
+      352
+    ]
+  },
+  "paper_JMCB": {
+    "source": "figure.pdf",
+    "crop": [
+      94,
+      93,
+      400,
+      299
+    ]
+  },
+  "paper_LiabilityManagement": {
+    "source": "figure.pdf",
+    "crop": [
+      64,
+      95,
+      223,
+      193
+    ]
+  },
+  "paper_MRT": {
+    "source": "figure.pdf",
+    "crop": [
+      76,
+      110,
+      552,
+      335
+    ]
+  },
+  "paper_NAIRU": {
+    "source": "figure.pdf",
+    "crop": [
+      283,
+      498,
+      558,
+      682
+    ]
+  },
+  "paper_NatRates": {
+    "source": "figure.pdf",
+    "crop": [
+      118,
+      44,
+      530,
+      273
+    ]
+  },
+  "paper_OECD": {
+    "source": "figure.pdf",
+    "crop": [
+      64,
+      132,
+      291,
+      271
+    ]
+  },
+  "paper_PDMAnalyt": {
+    "source": "figure.pdf",
+    "crop": [
+      74,
+      123,
+      497,
+      356
+    ]
+  },
+  "paper_QKF": {
+    "source": "figure.pdf",
+    "crop": [
+      44,
+      60,
+      541,
+      399
+    ]
+  },
+  "paper_RCLRR": {
+    "source": "figure.pdf",
+    "crop": [
+      72,
+      51,
+      464,
+      272
+    ]
+  },
+  "paper_RegimeSwitching": {
+    "source": "figure.pdf",
+    "crop": [
+      122,
+      152,
+      468,
+      353
+    ]
+  },
+  "paper_SVAR": {
+    "source": "figure-ica.pdf",
+    "crop": [
+      65,
+      157,
+      172,
+      248
+    ],
+    "source_url": "https://crest.science/wp-content/uploads/2020/10/2017-09.pdf",
+    "figure": "Figure 2, PDF page 43, rotated to landscape."
+  },
+  "paper_SVARMA": {
+    "source": "figure.pdf",
+    "crop": [
+      99,
+      131,
+      302,
+      319
+    ]
+  },
+  "paper_ShadowRateReal": {
+    "source": "fig_probs2.pdf",
+    "crop": [
+      86,
+      277,
+      505,
+      579
+    ]
+  },
+  "paper_SimDebt": {
+    "source": "figure.pdf",
+    "crop": [
+      57,
+      246,
+      286,
+      401
+    ]
+  },
+  "paper_Surprise": {
+    "source": "figure.pdf",
+    "crop": [
+      120,
+      60,
+      459,
+      168
+    ]
+  },
+  "paper_TLTRO": {
+    "source": "figure.pdf",
+    "crop": [
+      94,
+      119,
+      518,
+      346
+    ]
+  },
+  "paper_TVAsociale": {
+    "source": "figure.pdf",
+    "crop": [
+      65,
+      52,
+      259,
+      138
+    ]
+  },
+  "paper_TVNRI": {
+    "source": "figure.pdf",
+    "crop": [
+      68,
+      77,
+      545,
+      288
+    ]
+  },
+  "paper_Taylor": {
+    "source": "figure.pdf",
+    "crop": [
+      145,
+      242,
+      442,
+      468
+    ]
+  },
+  "paper_ZARG": {
+    "source": "figure.pdf",
+    "crop": [
+      95,
+      48,
+      296,
+      211
+    ]
+  },
+  "paper_debtActive": {
+    "source": "figure.pdf",
+    "crop": [
+      101,
+      163,
+      498,
+      433
+    ]
+  },
+  "paper_freqDomain": {
+    "source": "figure.pdf",
+    "crop": [
+      109,
+      129,
+      374,
+      295
+    ]
+  },
+  "paper_marcheTravailOCDE": {
+    "source": "figure.pdf",
+    "crop": [
+      42,
+      508,
+      279,
+      699
+    ]
+  },
+  "paper_modelPolicyRates": {
+    "source": "figure.pdf",
+    "crop": [
+      43,
+      261,
+      256,
+      442
+    ]
+  },
+  "paper_tractable": {
+    "source": "figure.pdf",
+    "crop": [
+      101,
+      158,
+      494,
+      364
+    ]
+  }
+}

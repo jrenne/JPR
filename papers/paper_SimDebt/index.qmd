@@ -6,7 +6,7 @@ date: "2/1/2006"
 date-format: "MMM D, YYYY"
 categories: [public debt, short paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Une mod\u00e9lisation analytique des strat\u00e9gies d'endettement de l'\u00c9tat"
+image-alt: "Changes in debt and interest rates under different monetary regimes."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

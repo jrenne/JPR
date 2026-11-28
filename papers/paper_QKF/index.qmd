@@ -6,7 +6,7 @@ date: "7/1/2015"
 date-format: "MMM D, YYYY"
 categories: [econometrics, published]
 image: "thumbnail.png"
-image-alt: "Illustration for A Quadratic Kalman Filter"
+image-alt: "Monte Carlo comparison of state estimates under alternative filtering methods."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

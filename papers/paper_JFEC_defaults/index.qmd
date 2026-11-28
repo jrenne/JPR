@@ -6,7 +6,7 @@ date: "11/29/2012"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Default, liquidity and crises: an econometric framework"
+image-alt: "Observed and fitted two-year BBB bond spreads."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

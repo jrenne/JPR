@@ -6,7 +6,7 @@ date: "5/20/2019"
 date-format: "MMM D, YYYY"
 categories: [term structure, monetary policy, macroeconomic dynamics, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Measuring inflation anchoring and uncertainty: A U.S. and euro area comparison"
+image-alt: "Survey and model-implied euro-area inflation distributions at a one-year horizon."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

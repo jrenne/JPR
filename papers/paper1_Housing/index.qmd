@@ -6,7 +6,7 @@ date: "9/1/2010"
 date-format: "MMM D, YYYY"
 categories: [macroprudential policy,book chapter]
 image: "thumbnail.png"
-image-alt: "Illustration for House price boom/bust cycles: identification issues and macro-prudential implications"
+image-alt: "House-price cycle estimated with a band-pass filter."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

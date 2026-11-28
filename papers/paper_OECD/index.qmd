@@ -6,7 +6,7 @@ date: "8/12/2013"
 date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
-image-alt: "Illustration for The effectiveness of monetary policy since the onset of the financial crisis"
+image-alt: "Estimated natural and actual real interest rates in the United States."
 ---
 
 

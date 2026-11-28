@@ -6,7 +6,7 @@ date: "12/11/2008"
 date-format: "MMM D, YYYY"
 categories: [public debt, book chapter]
 image: "thumbnail.png"
-image-alt: "Illustration for Liability management with inflation-linked products: The cases of Sweden, France and Italy"
+image-alt: "The relationship between debt risk and average maturity in simulated issuance strategies."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

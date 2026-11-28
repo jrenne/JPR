@@ -6,7 +6,7 @@ date: "5/27/2014"
 date-format: "MMM D, YYYY"
 categories: [macroprudential policy, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Measuring aggregate risk: Can we robustly identify asset-price boom\u2013bust cycles?"
+image-alt: "House-price cycle estimated with a band-pass filter."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

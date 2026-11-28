@@ -6,7 +6,7 @@ date: "9/14/2013"
 date-format: "MMM D, YYYY"
 categories: [term structure, econometrics, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Regime switching and bond pricing"
+image-alt: "Spanish and Irish ten-year sovereign spreads relative to Germany, with crisis regimes shaded."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

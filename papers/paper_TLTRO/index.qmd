@@ -6,7 +6,7 @@ date: "10/1/2014"
 date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Options embedded in ECB Targeted refinancing operations"
+image-alt: "The timeline of TLTRO operations and early repayments."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

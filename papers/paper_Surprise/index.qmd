@@ -6,7 +6,7 @@ date: "10/1/2014"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Pricing default events: Surprise, exogeneity and contagion"
+image-alt: "Observed and model-implied one-year default probabilities."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

@@ -6,7 +6,7 @@ date: "10/5/2020"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Affine modeling of credit risk, pricing of credit events, and contagion"
+image-alt: "Observed and model-implied one-year German credit default swap spreads."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

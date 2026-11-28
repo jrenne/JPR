@@ -6,7 +6,7 @@ date: "1/1/2006"
 date-format: "MMM D, YYYY"
 categories: [fiscal policy,macroeconomic dynamics,short paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Caract\u00e9ristiques des march\u00e9s du travail dans les pays de l'OCDE"
+image-alt: "Expected income and income risk across OECD countries."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

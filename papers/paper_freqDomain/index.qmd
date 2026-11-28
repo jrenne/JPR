@@ -6,7 +6,7 @@ date: "8/18/2017"
 date-format: "MMM D, YYYY"
 categories: [public debt, term structure, permanent working paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Frequency-domain analysis of debt service in a macro-finance model for the euro area"
+image-alt: "The cross-spectrum between debt service and real activity, with strategy comparisons."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

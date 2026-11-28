@@ -6,7 +6,7 @@ date: "11/16/2013"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Fiscal policy, default risk and euro-area sovereign bond spreads"
+image-alt: "KfW–Bund bond spreads across maturities."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

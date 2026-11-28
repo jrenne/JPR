@@ -24,17 +24,24 @@ or its PDF with an older version.
 ## Publication thumbnails
 
 Research previews use `thumbnail.png` rather than PDF files in image tags.
-The original PDF illustration files remain available as their sources. After
-updating a figure, regenerate previews with Python, `pdfplumber`, and Poppler:
+The original PDF illustration files remain available as their sources. Each
+preview uses an individually reviewed chart or panel, with crop coordinates in
+`scripts/thumbnail-selections.json`. This preserves the selected axes and labels
+and avoids turning an entire journal page into a tiny image.
+
+Regenerate the selected previews with Python and Poppler:
 
 ```sh
 python3 scripts/render-thumbnails.py
 quarto render
 ```
 
-The new climate-linkers article uses a conceptual SVG illustration of the
-financing, fiscal-risk and information channels. It contains no simulated
-or estimated quantities.
+For a new paper, add an explicit source and crop to the selection file. There is
+no automatic crop fallback. The JFI climate-linkers preview uses the funding-
+advantage panel from Exhibit 7; its original figure is kept in the paper folder.
+The SVAR preview uses an impulse-response panel from Figure 2 of the official
+[CREST working paper](https://crest.science/wp-content/uploads/2020/10/2017-09.pdf);
+the corresponding figure page is preserved as `paper_SVAR/figure-ica.pdf`.
 
 Review desktop and mobile output before committing the sources and updated
 `docs/` files. The image files are versioned, so normal rendering does not

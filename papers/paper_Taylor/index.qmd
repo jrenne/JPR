@@ -6,7 +6,7 @@ date: "10/1/2004"
 date-format: "MMM D, YYYY"
 categories: [monetary policy, permanent working paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Regle de Taylor et politique monetaire dans la zone euro"
+image-alt: "Expected and observed inflation compared with the Taylor-rule estimate."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

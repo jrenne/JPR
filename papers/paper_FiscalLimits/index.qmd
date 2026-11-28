@@ -6,7 +6,7 @@ date: "5/16/2024"
 date-format: "MMM D, YYYY"
 categories: [term structure, credit risk, public debt, working paper]
 image: "thumbnail.png"
-image-alt: "Illustration for Fiscal fatigue and sovereign credit spreads"
+image-alt: "Sovereign and risk-free yields as the debt-to-GDP ratio rises."
 ---
 
 

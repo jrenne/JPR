@@ -6,7 +6,7 @@ date: "8/1/2022"
 date-format: "MMM D, YYYY"
 categories: [macroprudential policy, published, climate risks]
 image: "thumbnail.png"
-image-alt: "Illustration for Required capital for long run risk"
+image-alt: "Required bank capital as a function of the loan rate."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

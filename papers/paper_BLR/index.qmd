@@ -6,7 +6,7 @@ date: "01/13/2025"
 date-format: "MMM D, YYYY"
 categories: [term structure, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Time-varying risk aversion and inflation-consumption correlation in an equilibrium term structure model"
+image-alt: "Ten-year inflation risk premiums and survey-implied estimates."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

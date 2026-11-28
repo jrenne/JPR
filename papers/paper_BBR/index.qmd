@@ -6,7 +6,7 @@ date: "8/3/2022"
 date-format: "MMM D, YYYY"
 categories: [macroeconomic dynamics, published]
 image: "thumbnail.png"
-image-alt: "Illustration for Understanding Swiss real interest rates in a financially globalized world"
+image-alt: "Ten-year real interest rates across countries."
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->
