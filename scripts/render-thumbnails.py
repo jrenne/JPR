@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh browser-compatible previews from the existing figure.pdf files.
+"""Refresh browser-compatible previews from the existing publication PDF figures.
 
 Requires pdfplumber and Poppler (pdftoppm). Run from any directory.
 The PNG files are versioned; routine Quarto rendering needs no Python step.
@@ -9,8 +9,10 @@ import os,re,json,subprocess
 import pdfplumber
 root=Path(__file__).resolve().parents[1];report=[]
 env=os.environ.copy()
+# This article has several PDFs; keep the selected figure rather than the full paper.
+selected_pdf={'paper_ShadowRateReal':'fig_probs2.pdf'}
 for qmd in sorted((root/'papers').glob('*/index.qmd')):
- s=qmd.read_text();source=qmd.parent/'figure.pdf'
+ s=qmd.read_text();source=qmd.parent/selected_pdf.get(qmd.parent.name,'figure.pdf')
  if not source.exists():continue
  m=re.search(r'^image:\s*"([^"\n]+)"\s*$',s,re.M)
  if not m:continue

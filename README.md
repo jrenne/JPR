@@ -24,7 +24,7 @@ or its PDF with an older version.
 ## Publication thumbnails
 
 Research previews use `thumbnail.png` rather than PDF files in image tags.
-The original `figure.pdf` files remain available as their sources. After
+The original PDF illustration files remain available as their sources. After
 updating a figure, regenerate previews with Python, `pdfplumber`, and Poppler:
 
 ```sh
