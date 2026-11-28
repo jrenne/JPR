@@ -4,7 +4,8 @@ author: "Pauline Chikhani, Jean-Paul Renne"
 description: "Quantitative Economics"
 date: "11/19/2025"
 categories: [term structure, climate risks, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for An analytical framework to price long-dated climate-exposed assets"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

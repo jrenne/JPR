@@ -4,7 +4,8 @@ author: "Jean-Paul Renne"
 description: "European Journal of Operational Research"
 date: "6/16/2016"
 categories: [term structure, monetary policy, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for A tractable interest rate model with explicit monetary policy rates"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

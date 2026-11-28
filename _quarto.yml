@@ -3,7 +3,7 @@
 # website settings
 website:
   title: "J.-P. Renne"
-  description: "J.-P. Renne personal website"   # A brief slogan (optional)
+  description: "Research in econometrics, asset pricing, climate risk and public debt; teaching and book resources."   # A brief slogan (optional)
   image: img/JPR2022.jpg
   favicon: img/favicon.png
   
@@ -16,6 +16,8 @@ website:
     left:
       - text: "Research"
         href: research.qmd
+      - text: "Book & Code"
+        href: book/index.qmd
       - text: "Teaching"
         href: teaching/index.qmd
       - text: "CV"
@@ -46,6 +48,9 @@ website:
 project:
   type: website
   output-dir: docs
+  resources:
+    - CNAME
+    - .nojekyll
 
   preview: 
     port: 22222

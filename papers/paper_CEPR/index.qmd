@@ -4,7 +4,8 @@ author: "Alain Monfort Giovanni Vitale Rasmus Ruffer Jean-Paul Renne"
 description: " CEPR Discussion Paper"
 date: "11/23/2003"
 categories: [macroeconomic dynamics, permanent working paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Is economic activity in the G7 synchronized? Common shocks versus spillover effects"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

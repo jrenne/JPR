@@ -4,7 +4,8 @@ author: "Maylis Coupet, Jean-Paul Renne"
 description: "Economie & prevision"
 date: "1/1/2008"
 categories: [fiscal policy, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for R\u00e9formes fiscales dans un mod\u00e8le DSGE France en \u00e9conomie ouverte"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

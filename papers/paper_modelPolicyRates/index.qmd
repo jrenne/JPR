@@ -4,7 +4,8 @@ author: "Jean-Paul Renne"
 description: "Studies in Nonlinear Dynamics & Econometrics"
 date: "5/31/2016"
 categories: [term structure, monetary policy, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for A model of the euro-area yield curve with discrete policy rates"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

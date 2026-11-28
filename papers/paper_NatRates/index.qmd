@@ -4,7 +4,8 @@ author: "Sébastien Fries, Jean-Stéphane Mésonnier, Sarah Mouabbi, Jean-Paul R
 description: "Journal of Applied Econometrics"
 date: "6/19/2018"
 categories: [macroeconomic dynamics, monetary policy, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for National natural rates of interest and the single monetary policy in the euro area"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

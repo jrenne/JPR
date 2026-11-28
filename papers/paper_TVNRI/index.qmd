@@ -4,7 +4,8 @@ author: "Jean-Stéphane Mésonnier, Jean-Paul Renne"
 description: "European Economic Review"
 date: "10/1/2007"
 categories: [monetary policy, macroeconomic dynamics, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for A time-varying \u201cnatural\u201d rate of interest for the euro area"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

@@ -4,7 +4,8 @@ author: "Alain Monfort, Jean-Paul Renne"
 description: "Journal of Financial Econometrics"
 date: "11/29/2012"
 categories: [term structure, credit risk, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Default, liquidity and crises: an econometric framework"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

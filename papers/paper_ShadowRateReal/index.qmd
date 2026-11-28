@@ -4,7 +4,8 @@ author: "Adam Golinski, Sophie Guilloux-Nefussi, Jean-Paul Renne"
 description: "Banque de France Working Paper"
 date: "10/7/2025"
 categories: [term structure, monetary policy, working paper]
-image: "fig_probs2.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for The Shadow Rate Model: Let\u2019s Make it Real!"
 ---
 
 This paper expands upon conventional shadow rate models, which typically concentrate on the term structure of nominal yields, by integrating real interest rates. Close to zero-lower-bound periods, real rates inherit part of the non-linearity stemming from the constraints that apply to nominal rates. We introduce a specific macro-finance adaptation of our real/nominal shadow rate model and apply it to U.S. data spanning the last five decades. We exploit the model to calculate real and nominal term premiums and to examine how the dynamic responses of real and nominal rates to economic shocks are constrained during zero-lower-bound periods.

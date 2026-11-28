@@ -4,7 +4,8 @@ author: "Christian Gouriéroux, Alain Monfort, Jean-Paul Renne"
 description: "Journal of Econometrics"
 date: "1/1/2017"
 categories: [macroeconomic dynamics, econometrics, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Statistical inference for independent component analysis: Application to structural VAR models"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

@@ -4,7 +4,8 @@ author: "Romain Bouis, Łukasz Rawdanowicz, Jean-Paul Renne, Shingo Watanabe, An
 description: "OECD Economics Department Working Papers"
 date: "8/12/2013"
 categories: [monetary policy, permanent working paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for The effectiveness of monetary policy since the onset of the financial crisis"
 ---
 
 

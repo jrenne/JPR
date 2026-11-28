@@ -1,0 +1,20 @@
+---
+title: "The Case for Climate Linkers"
+author: "Pauline Chikhani, Jean-Paul Renne"
+description: "The Journal of Fixed Income"
+date: "2026-10-23"
+date-format: "MMM D, YYYY"
+categories: [climate risks, public debt, published]
+image: "thumbnail.svg"
+image-alt: "Climate-linked bonds: financing benefits, fiscal exposure and price information."
+---
+
+The paper studies sovereign climate-linked bonds, whose payments depend on an observable climate index. These instruments transfer climate risk and can provide market-based signals about future climate outcomes. Issuers face a trade-off: investors may accept lower expected returns for protection against adverse climate states, but debt service then rises when climate damage can weaken public finances. In an illustrative calibration, financing gains and additional fiscal-risk costs are similar in magnitude, making information benefits, market liquidity and implementation costs central to the case for issuance.
+
+**Published online:** October 23, 2026, in *The Journal of Fixed Income*.
+
+**DOI:** [10.3905/jfi.2026.026](https://doi.org/10.3905/jfi.2026.026)
+
+::: {.feature-actions}
+[Read the article](https://doi.org/10.3905/jfi.2026.026){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+:::

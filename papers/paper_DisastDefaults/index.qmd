@@ -4,7 +4,8 @@ author: "Christian Gouriéroux, Alain Monfort, Sarah Mouabbi, Jean-Paul Renne"
 description: "Review of Finance"
 date: "8/18/2017"
 categories: [term structure, credit risk, macroprudential policy, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Disastrous Defaults"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

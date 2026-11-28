@@ -170,8 +170,10 @@ The identification and estimation of dynamic responses to structural shocks is o
 
 ```
 
-Several courses taught by [Alain Monfort](https://faculty.crest.fr/amonfort/), Fulvio Pegoraro, and me, each covering part of the material, served as starting points for *Asset Pricing with Discrete-Time Affine Processes*. The book was coauthored with Alain Monfort, Fulvio Pegoraro, and Guillaume Roussellet.
+Several courses taught by [Alain Monfort](https://faculty.crest.fr/amonfort/), Fulvio Pegoraro, and me, each covering part of the material, served as starting points for *Asset Pricing with Discrete-Time Affine Processes*. The book is a **work in progress**, coauthored with Alain Monfort, Fulvio Pegoraro, and Guillaume Roussellet.
 
-The book also draws on research at CREST and the Banque de France. Its teaching roots include the ECAP course taught by Alain Monfort and Fulvio Pegoraro at ENSAE, with the material subsequently enriched at several institutions, including Lausanne. I led the editing of the book and was responsible for its code and examples, while developing connections between reduced-form and structural asset-pricing approaches.
+The book also draws on research at CREST and the Banque de France. Its teaching roots include the ECAP course taught by Alain Monfort and Fulvio Pegoraro at ENSAE, with the material subsequently enriched at several institutions, including Lausanne. I am leading the editing of the book and am responsible for its code and examples, while developing connections between reduced-form and structural asset-pricing approaches.
 
 The book uses affine processes and conditional Laplace transforms to connect no-arbitrage pricing, economic mechanisms, and empirical implementation. Applications cover interest rates, derivatives, commodities, and credit and liquidity risk, together with filtering, estimation, information and expectations. Numerical examples and empirical illustrations accompany the theory; the companion website and the DTAM R package support their replication.
+
+[About the book project](../book/index.qmd)

@@ -1,50 +1,77 @@
 ---
-about:
-  template: jolla
-  id: about-block
-  image: "img/my_image.jpg"
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/jrenne
-    - icon: envelope
-      text: Email
-      href: "mailto:jean-paul.renne@unil.ch"  
-    - icon: book
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=DXgArakAAAAJ&hl=en
-    - icon: infinity
-      text: Unisciences
-      href: https://applicationspub.unil.ch/interpub/noauth/php/Un/UnPers.php?PerNum=1175304&LanCode=8
+pagetitle: "Jean-Paul Renne | Economics at HEC Lausanne"
+description: "Econometrics, asset pricing, climate risk and public debt. Research, teaching and book resources by Jean-Paul Renne, professor of economics at HEC Lausanne."
+page-layout: full
 ---
 
+::: {.home-page}
+```{=html}
+<section class="home-hero" aria-labelledby="profile-title">
+  <div class="hero-copy">
+    <p class="eyebrow">HEC Lausanne · University of Lausanne</p>
+    <h1 id="profile-title">Jean-Paul Renne</h1>
+    <p class="hero-subtitle">Econometrics, asset pricing and public debt</p>
+    <p>I am a professor of economics at HEC Lausanne. My research develops time-series models to study interest rates, climate risks and the management of public debt.</p>
+    <div class="hero-actions">
+      <a href="research.html" class="btn btn-primary">Research</a>
+      <a href="book/index.html" class="btn btn-outline-primary">Book &amp; code</a>
+      <a href="teaching/index.html" class="btn btn-outline-primary">Teaching</a>
+      <a href="cv/index.html" class="btn btn-outline-primary">CV</a>
+    </div>
+    <p class="profile-links"><a href="mailto:jean-paul.renne@unil.ch">Email</a> · <a href="https://scholar.google.com/citations?user=DXgArakAAAAJ&amp;hl=en">Google Scholar</a> · <a href="https://github.com/jrenne">GitHub</a> · <a href="https://applicationspub.unil.ch/interpub/noauth/php/Un/UnPers.php?PerNum=1175304&amp;LanCode=8">UNIL profile</a></p>
+  </div>
+  <div class="hero-portrait"><img src="img/my_image.jpg" alt="Jean-Paul Renne" width="220" height="220"></div>
+</section>
+```
 
+::: {.book-feature #book}
+[Book project · Work in progress]{.eyebrow .book-status}
 
+## Asset Pricing with Discrete-Time Affine Processes
 
-::: {#about-block}
+[Jean-Paul Renne · Alain Monfort · Fulvio Pegoraro · Guillaume Roussellet]{.book-authors}
+
+A common framework for no-arbitrage pricing, economic mechanisms and empirical implementation, with numerical examples and companion R code.
+
+::: {.feature-actions}
+[About the book](book/index.qmd){.btn .btn-primary}
+[Companion website](https://jrenne.github.io/MPRR_codes/){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
 :::
 
-# Welcome to my website!
+::: {.section-heading}
+## Recent research
 
-<!-- {{< ai google-scholar >}} -->
+[All research →](research.qmd)
+:::
 
-<!-- Pour essai @Hemingway1952 -->
+::: {.research-highlights}
+::: {.research-highlight}
+[The Journal of Fixed Income · 2026]{.eyebrow}
 
-<!-- [link to image](img/my_image.jpg) [link to CV](cv/cv.pdf) -->
+### [The Case for Climate Linkers](papers/paper_ClimateLinkers_JFI/index.qmd)
 
-<!-- ```{r} -->
-<!-- #| label: fig-airquality -->
-<!-- #| fig-cap: "Temperature and ozone level." -->
-<!-- #| warning: false -->
-<!-- plot(rnorm(10)) -->
-<!-- 1000^2 -->
-<!-- ``` -->
+[With Pauline Chikhani]{.coauthors}
 
+Sovereign climate-linked bonds: financing benefits, fiscal exposure and the information produced by a new market.
+:::
 
-I am a professor of economics at HEC Lausanne, which I joined in 2015. Previously, I worked as a senior economist at the [Banque de France](https://www.banque-france.fr/en/page-sommaire/research), and as the head of operational research at the [French Debt Management Office](https://www.aft.gouv.fr) (Agence France Trésor). 
+::: {.research-highlight}
+[Quantitative Economics · 2025]{.eyebrow}
 
-My research focuses on time series modeling, with applications to interest rate dynamics, catastrophe risk pricing, and public debt management.
+### [An analytical framework to price long-dated climate-exposed assets](papers/paper_ClimateLinkers/index.qmd)
 
-I have carried out consulting assignments for various institutions: European Central Bank (ECB), Bank for International Settlements (BIS), Organisation for Economic Co-operation and Development (OECD), Banque de France, Électricité de France (EDF), Swiss Federal Finance Administration (AFF), Swiss State Secretariat for Economic Affairs (SECO).
+[With Pauline Chikhani]{.coauthors}
 
-On this website, you'll find my published work, my work in progress, and links to related material (codes). Please feel free to [contact me](mailto:jean-paul.renne@unil.ch) if you have any questions.
+A stochastic framework connecting climate dynamics, long-horizon risks and asset prices.
+:::
+:::
+
+::: {.home-background}
+## Background and experience
+
+I joined HEC Lausanne in 2015. Previously, I was a senior economist at the [Banque de France](https://www.banque-france.fr/en/page-sommaire/research) and head of operational research at the [French Debt Management Office](https://www.aft.gouv.fr) (Agence France Trésor).
+
+I have carried out consulting assignments for the European Central Bank (ECB), Bank for International Settlements (BIS), Organisation for Economic Co-operation and Development (OECD), Banque de France, Électricité de France (EDF), Swiss Federal Finance Administration (AFF), Swiss State Secretariat for Economic Affairs (SECO), and Lazard Frères Banque.
+:::
+:::

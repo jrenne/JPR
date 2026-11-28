@@ -4,7 +4,8 @@ author: "Jean-Stéphane Mésonnier, Jean-Paul Renne"
 description: "Banque de France Working Paper"
 date: "10/1/2004"
 categories: [monetary policy, permanent working paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Regle de Taylor et politique monetaire dans la zone euro"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

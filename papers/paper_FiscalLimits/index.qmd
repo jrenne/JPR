@@ -4,7 +4,8 @@ author: "Jean-Paul Renne, Kevin Pallara"
 description: "Working Paper"
 date: "5/16/2024"
 categories: [term structure, credit risk, public debt, working paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Fiscal fatigue and sovereign credit spreads"
 ---
 
 

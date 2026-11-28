@@ -1,0 +1,26 @@
+---
+title: "Asset Pricing with Discrete-Time Affine Processes"
+---
+
+[Work in progress]{.project-status}
+
+**Jean-Paul Renne, Alain Monfort, Fulvio Pegoraro, and Guillaume Roussellet**
+
+This book project uses discrete-time affine processes and conditional Laplace transforms to connect no-arbitrage pricing, economic mechanisms and empirical implementation. It develops reduced-form and structural approaches to asset pricing, together with the filtering and estimation methods needed to use them in practice.
+
+Applications cover interest rates, derivatives, commodities, and credit and liquidity risk. Numerical examples and empirical illustrations accompany the theory. The material is intended for graduate students, researchers and practitioners.
+
+## Companion code
+
+The companion website gathers chapter-specific R code, calibrations and data instructions for the book's numerical and empirical illustrations. The `DTAM` R package supplies reusable tools for simulation, pricing, filtering and estimation.
+
+::: {.feature-actions}
+[Book companion website](https://jrenne.github.io/MPRR_codes/){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[DTAM R package](https://github.com/jrenne/DTAM){.btn .btn-outline-primary target="_blank" rel="noopener noreferrer"}
+:::
+
+## Research and teaching background
+
+Several courses taught by Alain Monfort, Fulvio Pegoraro, and me, each covering part of the material, served as starting points for the book. Its teaching roots include the ECAP course taught by Alain Monfort and Fulvio Pegoraro at ENSAE, with the material subsequently enriched at several institutions, including Lausanne.
+
+The project also draws on research at CREST and the Banque de France. I am leading the editing of the book and am responsible for its code and examples, while developing connections between reduced-form and structural asset-pricing approaches.

@@ -4,7 +4,8 @@ author: "Jean-Paul Renne, Nicolas Sagnes"
 description: "DPAE"
 date: "2/1/2006"
 categories: [public debt, short paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Une mod\u00e9lisation analytique des strat\u00e9gies d'endettement de l'\u00c9tat"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

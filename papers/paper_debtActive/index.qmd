@@ -4,7 +4,8 @@ author: "Jean-Paul Renne"
 description: "Direction du Tresor Working Paper"
 date: "11/1/2007"
 categories: [public debt, permanent working paper]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for What are the consequences of active management of average debt maturity in terms of cost and risk?"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->

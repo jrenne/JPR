@@ -4,7 +4,8 @@ author: "Kevin Pallara, Jean-Paul Renne"
 description: "Management Science"
 date: "3/29/2023"
 categories: [term structure, public debt, published]
-image: "figure.pdf"
+image: "thumbnail.png"
+image-alt: "Illustration for Fiscal limits and the pricing of Eurobonds"
 ---
 
 <!-- description: "Affine Term Structure Model that provides non-negative yields and is able to accommodate a short-term rate that stays at the zero lower bound (ZLB) for extended periods of time." -->
