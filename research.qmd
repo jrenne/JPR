@@ -4,6 +4,7 @@ listing:
   contents: papers
   sort: "date desc"
   type: default
+  fields: [title, description, date, author, categories]
   categories: true
   max-items: 50
 ---
