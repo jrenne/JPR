@@ -21,6 +21,4 @@ The companion website gathers chapter-specific R code, calibrations and data ins
 
 ## Research and teaching background
 
-Several courses taught by Alain Monfort, Fulvio Pegoraro, and me, each covering part of the material, served as starting points for the book. Its teaching roots include the ECAP course taught by Alain Monfort and Fulvio Pegoraro at ENSAE, with the material subsequently enriched at several institutions, including Lausanne.
-
-The project also draws on research at CREST and the Banque de France. I am leading the editing of the book and am responsible for its code and examples, while developing connections between reduced-form and structural asset-pricing approaches.
+Several courses taught by Alain Monfort, Fulvio Pegoraro, and me, each covering part of the material, served as starting points for the book.
