@@ -1,0 +1,21 @@
+/* Brand artwork: Simple Icons (CC0), https://github.com/simple-icons/simple-icons.
+   Brand names and logos remain trademarks of their respective owners. */
+.navbar .bi-google-scholar::before,
+.navbar .bi-orcid::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  background-color: currentColor;
+  vertical-align: -0.125em;
+}
+
+.navbar .bi-google-scholar::before {
+  -webkit-mask: url("../img/icons/google-scholar.svg") center / contain no-repeat;
+  mask: url("../img/icons/google-scholar.svg") center / contain no-repeat;
+}
+
+.navbar .bi-orcid::before {
+  -webkit-mask: url("../img/icons/orcid.svg") center / contain no-repeat;
+  mask: url("../img/icons/orcid.svg") center / contain no-repeat;
+}

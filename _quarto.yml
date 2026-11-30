@@ -10,6 +10,7 @@ website:
   # start of the navigation bar at the top of the website
   navbar:
     pinned: true
+    collapse-below: xxl
     logo: /img/logo.png
     
     # your sub-pages
@@ -28,14 +29,17 @@ website:
     # your social media handles
     right:
     - icon: github
-      text: Github
+      text: GitHub
       href: https://github.com/jrenne
     - icon: envelope
       text: Email
       href: "mailto:jean-paul.renne@unil.ch"  
-    - icon: book
+    - icon: google-scholar
       text: Google Scholar
       href: https://scholar.google.com/citations?user=DXgArakAAAAJ&hl=en
+    - icon: orcid
+      text: ORCID
+      href: https://orcid.org/0000-0002-0797-2457
   
 
   search: 
@@ -51,6 +55,7 @@ project:
   resources:
     - CNAME
     - .nojekyll
+    - img/icons/
 
   preview: 
     port: 22222
@@ -65,6 +70,7 @@ bibliography: biblio.bib
 
 format:
   html:
+    css: html/navbar-icons.css
     fontsize: 1.1em
     theme: 
       - pulse
