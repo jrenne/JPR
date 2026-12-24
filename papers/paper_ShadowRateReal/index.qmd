@@ -5,7 +5,7 @@ description: "Journal of Financial Econometrics (forthcoming, 2027)"
 date: "2026-12-22"
 date-format: "MMM D, YYYY"
 published-title: "Updated"
-categories: [term structure, monetary policy, forthcoming]
+categories: [term structure, monetary policy, forthcoming, published]
 image: "thumbnail.png"
 image-alt: "Model probability contours as a function of the natural rate and inflation target."
 ---
